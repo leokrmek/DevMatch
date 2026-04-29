@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(npx next:*)",
-      "Read(//c/c/Users/Leo/Desktop/DevMatch/MAIN PROJECT CODE/**)"
-    ]
-  }
-}
