@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep *)",
+      "Bash(grep -r \"conversations\\\\|messages\" \"c:/Users/Leo/Desktop/DevMatch/MAIN PROJECT CODE\" --include=\"*.ts\" --include=\"*.tsx\" --include=\"*.sql\" ! -path \"*/node_modules/*\" ! -path \"*/.next/*\")",
+      "Bash(grep -E \"\\\\.sql$\")",
+      "Bash(npm install *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Leo\\Desktop\\DevMatch\\MAIN PROJECT CODE\\app\\api\\threads\\[id]",
+      "c:\\Users\\Leo\\Desktop\\DevMatch\\MAIN PROJECT CODE\\app\\inbox"
+    ]
+  }
+}
